@@ -1,0 +1,465 @@
+{
+  "version": 1,
+  "author": "Velxio",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-velxio-esp32-devkit-c-v4",
+      "id": "esp32-devkit-c-v4",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-lcd1602-i2c",
+      "id": "lcd1602_i2c_1796808314630_cc9fefm5t",
+      "top": -189,
+      "left": 154,
+      "attrs": {
+        "i2cAddress": "0x27",
+        "pins": "i2c",
+        "background": "green",
+        "color": "black",
+        "backlight": true
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzzer_1796883127845_90ejm7lah",
+      "top": 147,
+      "left": -320,
+      "attrs": {
+        "hasSignal": false
+      }
+    },
+    {
+      "type": "wokwi-junction",
+      "id": "junction_a3fc8b76-007a-4f5e-836d-31617e2037ff",
+      "top": 226,
+      "left": -289,
+      "attrs": {
+        "color": "#000000",
+        "state": false,
+        "value": false
+      }
+    },
+    {
+      "type": "wokwi-pro-heater",
+      "id": "pro_heater_1796885521046_ynl2cdtkw",
+      "top": -372,
+      "left": -538,
+      "rotate": 180,
+      "attrs": {
+        "maxTemp": 300,
+        "tau": 40
+      }
+    },
+    {
+      "type": "wokwi-pro-dc-motor",
+      "id": "pro_dc_motor_1796886196181_8ydofngdo",
+      "top": -187,
+      "left": -815,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gas-sensor",
+      "id": "gas_sensor_1796886453669_bh1leo3w7",
+      "top": 3,
+      "left": 343,
+      "rotate": 90,
+      "attrs": {
+        "ledPower": false,
+        "ledD0": false,
+        "gasLevel": 61
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "resistor_1796894523995_i1l1m1wxw",
+      "top": -3,
+      "left": -707,
+      "rotate": 90,
+      "attrs": {
+        "value": "4700",
+        "power": "0.25"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "potentiometer_1796894657573_jcpnuueep",
+      "top": -124,
+      "left": -302,
+      "attrs": {
+        "min": 0,
+        "max": 1023,
+        "value": 0,
+        "step": 1,
+        "startDegree": -135,
+        "endDegree": 135
+      }
+    },
+    {
+      "type": "wokwi-junction",
+      "id": "junction_8a82860b-47ab-40b0-ae90-1f9b94412142",
+      "top": 526,
+      "left": 299,
+      "attrs": {
+        "color": "#cc0000",
+        "state": false,
+        "value": false
+      }
+    },
+    {
+      "type": "wokwi-mosfet-2n7000",
+      "id": "mosfet_2n7000_1796895301292_bh7jocifo",
+      "top": 149,
+      "left": -941,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "resistor_1796895414023_2o60v8by4",
+      "top": 492,
+      "left": -955,
+      "rotate": 90,
+      "attrs": {
+        "value": "220",
+        "power": "0.25"
+      }
+    },
+    {
+      "type": "wokwi-resistor-10k",
+      "id": "resistor_10k_1796895499192_4s2tei7sn",
+      "top": 337,
+      "left": -1005,
+      "rotate": 180,
+      "attrs": {
+        "value": "10000",
+        "power": "0.25"
+      }
+    },
+    {
+      "type": "wokwi-junction",
+      "id": "junction_640de156-5d0c-4eeb-a466-308f0257844c",
+      "top": 367,
+      "left": -1036,
+      "attrs": {
+        "color": "#22c55e"
+      }
+    },
+    {
+      "type": "wokwi-mosfet-2n7000",
+      "id": "mosfet_2n7000_1796895982896_26qnay4jl",
+      "top": -174,
+      "left": -560,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "resistor_1796896061055_lqhgzmwtq",
+      "top": -283,
+      "left": -181,
+      "rotate": 180,
+      "attrs": {
+        "value": "220",
+        "power": "0.25"
+      }
+    },
+    {
+      "type": "wokwi-resistor-10k",
+      "id": "resistor_10k_1796896207484_lzo3u5tft",
+      "top": -247,
+      "left": -392,
+      "rotate": 90,
+      "attrs": {
+        "value": "10000",
+        "power": "0.25"
+      }
+    },
+    {
+      "type": "wokwi-junction",
+      "id": "junction_34f65b9c-4b55-4bc2-a16f-1aabaedee70b",
+      "top": -367,
+      "left": -343,
+      "attrs": {
+        "color": "#22c55e"
+      }
+    },
+    {
+      "type": "wokwi-junction",
+      "id": "junction_e4ec94fc-30d5-45ea-b41b-9e153735e63e",
+      "top": 360,
+      "left": -502,
+      "attrs": {
+        "color": "#000000"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "resistor_1796900559121_1up2ark0s",
+      "top": 92,
+      "left": -690,
+      "rotate": 90,
+      "attrs": {
+        "value": "4700",
+        "power": "0.25"
+      }
+    },
+    {
+      "type": "wokwi-breadboard",
+      "id": "breadboard_1796809868185_jnfqbv1s2",
+      "top": 183,
+      "left": -749,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pro-ds18b20",
+      "id": "pro_ds18b20_1796885627371_aawt78dvw",
+      "top": -207,
+      "left": -765,
+      "rotate": 180,
+      "attrs": {
+        "temperature": 12.5
+      }
+    }
+  ],
+  "connections": [
+    [
+      "lcd1602_i2c_1796808314630_cc9fefm5t:SCL",
+      "esp32-devkit-c-v4:26",
+      "#22c55e",
+      []
+    ],
+    [
+      "lcd1602_i2c_1796808314630_cc9fefm5t:SDA",
+      "esp32-devkit-c-v4:27",
+      "#0000cc",
+      []
+    ],
+    [
+      "lcd1602_i2c_1796808314630_cc9fefm5t:GND",
+      "esp32-devkit-c-v4:GND.2",
+      "black",
+      []
+    ],
+    [
+      "buzzer_1796883127845_90ejm7lah:1",
+      "junction_a3fc8b76-007a-4f5e-836d-31617e2037ff:J",
+      "black",
+      []
+    ],
+    [
+      "esp32-devkit-c-v4:16",
+      "pro_dc_motor_1796886196181_8ydofngdo:+",
+      "#cc0000",
+      []
+    ],
+    [
+      "resistor_1796894523995_i1l1m1wxw:2",
+      "esp32-devkit-c-v4:3V3",
+      "#cc0000",
+      []
+    ],
+    [
+      "potentiometer_1796894657573_jcpnuueep:VCC",
+      "esp32-devkit-c-v4:3V3",
+      "#cc0000",
+      []
+    ],
+    [
+      "pro_dc_motor_1796886196181_8ydofngdo:-",
+      "mosfet_2n7000_1796895301292_bh7jocifo:D",
+      "black",
+      []
+    ],
+    [
+      "esp32-devkit-c-v4:17",
+      "resistor_1796895414023_2o60v8by4:2",
+      "#22c55e",
+      []
+    ],
+    [
+      "mosfet_2n7000_1796895301292_bh7jocifo:G",
+      "junction_640de156-5d0c-4eeb-a466-308f0257844c:J",
+      "#22c55e",
+      []
+    ],
+    [
+      "junction_640de156-5d0c-4eeb-a466-308f0257844c:J",
+      "resistor_1796895414023_2o60v8by4:1",
+      "#22c55e",
+      []
+    ],
+    [
+      "resistor_10k_1796895499192_4s2tei7sn:2",
+      "junction_640de156-5d0c-4eeb-a466-308f0257844c:J",
+      "black",
+      []
+    ],
+    [
+      "esp32-devkit-c-v4:35",
+      "potentiometer_1796894657573_jcpnuueep:SIG",
+      "#22c55e",
+      []
+    ],
+    [
+      "pro_heater_1796885521046_ynl2cdtkw:2",
+      "mosfet_2n7000_1796895982896_26qnay4jl:D",
+      "black",
+      []
+    ],
+    [
+      "esp32-devkit-c-v4:15",
+      "resistor_1796896061055_lqhgzmwtq:1",
+      "#22c55e",
+      []
+    ],
+    [
+      "mosfet_2n7000_1796895982896_26qnay4jl:G",
+      "junction_34f65b9c-4b55-4bc2-a16f-1aabaedee70b:J",
+      "#FF8C00",
+      []
+    ],
+    [
+      "junction_34f65b9c-4b55-4bc2-a16f-1aabaedee70b:J",
+      "resistor_1796896061055_lqhgzmwtq:2",
+      "black",
+      []
+    ],
+    [
+      "resistor_10k_1796896207484_lzo3u5tft:1",
+      "junction_34f65b9c-4b55-4bc2-a16f-1aabaedee70b:J",
+      "black",
+      []
+    ],
+    [
+      "mosfet_2n7000_1796895982896_26qnay4jl:S",
+      "junction_e4ec94fc-30d5-45ea-b41b-9e153735e63e:J",
+      "black",
+      []
+    ],
+    [
+      "esp32-devkit-c-v4:34",
+      "gas_sensor_1796886453669_bh1leo3w7:AOUT",
+      "#8B4513",
+      []
+    ],
+    [
+      "esp32-devkit-c-v4:5V",
+      "gas_sensor_1796886453669_bh1leo3w7:VCC",
+      "#cc0000",
+      []
+    ],
+    [
+      "esp32-devkit-c-v4:5V",
+      "breadboard_1796809868185_jnfqbv1s2:bp.50",
+      "#cc0000",
+      []
+    ],
+    [
+      "lcd1602_i2c_1796808314630_cc9fefm5t:VCC",
+      "breadboard_1796809868185_jnfqbv1s2:bp.33",
+      "#cc0000",
+      []
+    ],
+    [
+      "gas_sensor_1796886453669_bh1leo3w7:GND",
+      "breadboard_1796809868185_jnfqbv1s2:bn.27",
+      "black",
+      []
+    ],
+    [
+      "potentiometer_1796894657573_jcpnuueep:GND",
+      "breadboard_1796809868185_jnfqbv1s2:bn.30",
+      "black",
+      []
+    ],
+    [
+      "resistor_10k_1796895499192_4s2tei7sn:1",
+      "breadboard_1796809868185_jnfqbv1s2:bn.5",
+      "black",
+      []
+    ],
+    [
+      "mosfet_2n7000_1796895301292_bh7jocifo:S",
+      "breadboard_1796809868185_jnfqbv1s2:bn.12",
+      "#22c55e",
+      []
+    ],
+    [
+      "junction_a3fc8b76-007a-4f5e-836d-31617e2037ff:J",
+      "breadboard_1796809868185_jnfqbv1s2:48t.a",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "resistor_10k_1796896207484_lzo3u5tft:2",
+      "breadboard_1796809868185_jnfqbv1s2:bn.25",
+      "black",
+      []
+    ],
+    [
+      "junction_e4ec94fc-30d5-45ea-b41b-9e153735e63e:J",
+      "breadboard_1796809868185_jnfqbv1s2:bn.20",
+      "black",
+      []
+    ],
+    [
+      "pro_heater_1796885521046_ynl2cdtkw:1",
+      "breadboard_1796809868185_jnfqbv1s2:bp.18",
+      "#cc0000",
+      []
+    ],
+    [
+      "resistor_1796900559121_1up2ark0s:2",
+      "esp32-devkit-c-v4:4",
+      "#22c55e",
+      []
+    ],
+    [
+      "breadboard_1796809868185_jnfqbv1s2:bn.50",
+      "esp32-devkit-c-v4:GND.3",
+      "black",
+      []
+    ],
+    [
+      "pro_ds18b20_1796885627371_aawt78dvw:VDD",
+      "resistor_1796894523995_i1l1m1wxw:1",
+      "#cc0000",
+      []
+    ],
+    [
+      "pro_ds18b20_1796885627371_aawt78dvw:DQ",
+      "resistor_1796900559121_1up2ark0s:1",
+      "#22c55e",
+      []
+    ],
+    [
+      "pro_ds18b20_1796885627371_aawt78dvw:GND",
+      "breadboard_1796809868185_jnfqbv1s2:bn.1",
+      "black",
+      []
+    ],
+    [
+      "buzzer_1796883127845_90ejm7lah:1",
+      "breadboard_1796809868185_jnfqbv1s2:bn.38",
+      "black",
+      []
+    ],
+    [
+      "buzzer_1796883127845_90ejm7lah:2",
+      "esp32-devkit-c-v4:13",
+      "purple",
+      []
+    ],
+    [
+      "esp32-devkit-c-v4:25",
+      "gas_sensor_1796886453669_bh1leo3w7:DOUT",
+      "#FF8C00",
+      []
+    ]
+  ]
+}
